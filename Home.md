@@ -3,7 +3,7 @@ This is a Natural Language Processing project from the DKE NLP Course.
 
 1. [Project overview](https://github.com/ProgramAbel/RCP/wiki/Project-Overview)
 
-2. Project setup
+2. [Project setup](https://github.com/ProgramAbel/RCP/wiki/Project-Setup)
 
 3. Project report
 
